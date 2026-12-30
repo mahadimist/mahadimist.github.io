@@ -1,6 +1,6 @@
 # Md. Mahadi Hasan — Academic Portfolio
 
-Personal research portfolio of **Md. Mahadi Hasan**, Ph.D. researcher in Electrical & Computer Engineering at Clarkson University.
+Personal research portfolio of **Md. Mahadi Hasan**, Ph.D. Student and Graduate Research Assistant in Electrical & Computer Engineering at Clarkson University.
 
 All results on the site are quoted directly from the published papers.
 
